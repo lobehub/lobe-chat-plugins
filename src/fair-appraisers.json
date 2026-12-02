@@ -1,0 +1,23 @@
+{
+  "author": "Appraisily",
+  "createdAt": "2026-12-02",
+  "homepage": "https://fairappraisers.org/mcp/",
+  "identifier": "fair-appraisers",
+  "manifest": "https://mcp.fairappraisers.org/mcp",
+  "meta": {
+    "avatar": "https://fairappraisers.org/apple-touch-icon.png",
+    "category": "tools",
+    "description": "Search 6,400+ public U.S. personal-property appraiser profiles (fine art, antiques, jewelry, collectibles) by location, specialty, and intended use. Read-only, no API key required.",
+    "tags": [
+      "mcp",
+      "appraisers",
+      "fine-art",
+      "antiques",
+      "jewelry",
+      "directory",
+      "search"
+    ],
+    "title": "FAIR Appraisers"
+  },
+  "schemaVersion": 1
+}
