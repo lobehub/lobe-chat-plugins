@@ -1,0 +1,15 @@
+{
+  "author": "FoxAPIs",
+  "createdAt": "2026-12-03",
+  "homepage": "https://foxapis.com/?ref=lobechat",
+  "identifier": "foxapis",
+  "manifest": "https://foxapis.com/mcp/data?ref=lobechat",
+  "meta": {
+    "avatar": "https://foxapis.com/apple-touch-icon.png",
+    "category": "tools",
+    "description": "US company records with dates and source links: layoff notices, SEC Form D raises, vendor risk checks. A few name searches are free; the rest needs a FoxAPIs key.",
+    "tags": ["mcp", "company-data", "layoffs", "sec-form-d", "vendor-risk", "research"],
+    "title": "FoxAPIs company records"
+  },
+  "schemaVersion": 1
+}
