@@ -1,0 +1,24 @@
+{
+  "author": "foredstudio",
+  "createdAt": "2026-12-09",
+  "homepage": "https://x402.fored.id",
+  "identifier": "oleg-x402-tools",
+  "manifest": "https://x402.fored.id/mcp",
+  "meta": {
+    "avatar": "🛡️",
+    "category": "tools",
+    "description": "Autonomous Web3, Smart-Contract, DevSecOps, x402 v2 & MCP security auditing server offering 90 instant pay-per-call Base USDC endpoints ($0.001-$0.10) with free /api/sample/* previews and 173 MCP tools.",
+    "tags": [
+      "mcp",
+      "x402",
+      "security",
+      "web3",
+      "devsecops",
+      "audit",
+      "base",
+      "usdc"
+    ],
+    "title": "OLEG x402 Security & Verification Tools"
+  },
+  "schemaVersion": 1
+}
