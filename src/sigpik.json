@@ -1,0 +1,22 @@
+{
+  "author": "Sigpik",
+  "createdAt": "2026-12-03",
+  "homepage": "https://sigpik.com/developers",
+  "identifier": "sigpik",
+  "manifest": "https://sigpik.com/api/mcp",
+  "meta": {
+    "avatar": "https://raw.githubusercontent.com/ningshenlo/sigpik-mcp/main/logo-400.png",
+    "category": "tools",
+    "description": "AI SaaS market intelligence & competitive research: monthly traffic, MoM growth drivers, acquisition channels, competitor signals, and verified outreach directories. Free tier: 100 calls/month.",
+    "tags": [
+      "mcp",
+      "ai-saas",
+      "market-intelligence",
+      "competitor-analysis",
+      "seo",
+      "traffic"
+    ],
+    "title": "Sigpik AI SaaS Intelligence"
+  },
+  "schemaVersion": 1
+}
