@@ -1,0 +1,22 @@
+{
+  "author": "The SEO Agent",
+  "createdAt": "2026-12-10",
+  "homepage": "https://www.theseoagent.ai/connect/mcp",
+  "identifier": "the-seo-agent",
+  "manifest": "https://www.theseoagent.ai/mcp",
+  "meta": {
+    "avatar": "https://pub-7b7e113230d048bdbf14e823d5e6437b.r2.dev/connector-store-assets/b3357fe0-1d05-42f8-8203-0c00bf1d7129.png",
+    "category": "tools",
+    "description": "Remote OAuth 2.1 SEO & AEO MCP server with 23 read/write tools for Google Search Console analytics, real-volume keyword research, technical site audits, AI visibility checks, fact-checked article generation, and confirmed CMS publishing.",
+    "tags": [
+      "mcp",
+      "seo",
+      "aeo",
+      "keyword-research",
+      "google-search-console",
+      "content-marketing"
+    ],
+    "title": "The SEO Agent"
+  },
+  "schemaVersion": 1
+}
