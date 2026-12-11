@@ -1,0 +1,23 @@
+{
+  "author": "BLTECH",
+  "createdAt": "2026-12-11",
+  "homepage": "https://compliance.bltech.tech/",
+  "identifier": "eu-b2b-compliance",
+  "manifest": "https://compliance.bltech.tech/.well-known/lobe-plugin.json",
+  "meta": {
+    "avatar": "https://compliance.bltech.tech/favicon.svg",
+    "category": "tools",
+    "description": "Deterministic + live-registry European 2026 B2B Compliance & E-Invoicing plugin: 2026 Readiness Audit (live INSEE + EU VIES Art. 138 + OpenPeppol), Factur-X / Peppol UBL / XRechnung 3.0 XML parser, 31-country EU VAT & SEPA IBAN validation.",
+    "tags": [
+      "e-invoicing",
+      "factur-x",
+      "peppol",
+      "eu-vat",
+      "vies",
+      "sepa",
+      "compliance"
+    ],
+    "title": "EU/FR 2026 B2B Compliance & Factur-X"
+  },
+  "schemaVersion": 1
+}
