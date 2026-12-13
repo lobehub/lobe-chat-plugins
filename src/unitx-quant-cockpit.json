@@ -1,0 +1,21 @@
+{
+  "author": "unitxfi",
+  "createdAt": "2026-12-13",
+  "homepage": "https://unitxfi.com",
+  "identifier": "unitx-quant-cockpit",
+  "manifest": "https://unitxfi.com/openai/lobe-manifest.json",
+  "meta": {
+    "avatar": "https://raw.githubusercontent.com/unitxfi/unitx-plugin/main/assets/logo-400.png",
+    "category": "stocks-finance",
+    "description": "Zero-DSL Python 15bps quant strategy verifier, Hyperliquid 0x wallet loss & liquidation audit, Polymarket CLOB V2 EV radar, and Base 0bps US stock proofs.",
+    "tags": [
+      "crypto",
+      "quant",
+      "backtesting",
+      "hyperliquid",
+      "polymarket"
+    ],
+    "title": "UnitX Quant & Risk Cockpit"
+  },
+  "schemaVersion": 1
+}
