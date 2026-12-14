@@ -1,0 +1,21 @@
+{
+  "author": "walkinginw",
+  "createdAt": "2026-12-14",
+  "homepage": "https://github.com/walkinginw/caibaoct",
+  "identifier": "caibaoct-ashare",
+  "manifest": "https://caibaoct.com/.well-known/lobe-plugin.json",
+  "meta": {
+    "avatar": "https://raw.githubusercontent.com/walkinginw/caibaoct/main/assets/logo-400.png",
+    "category": "stocks-finance",
+    "description": "Free, zero-auth China A-share (5,500+ listed companies) statutory financial statement forensics, peer-calibrated TTM cashflow diagnostics, audit hard-redline screening, and commodity futures spread radar.",
+    "tags": [
+      "a-share",
+      "financial-analysis",
+      "stock-screening",
+      "quant",
+      "mcp"
+    ],
+    "title": "CaibaoCT A-Share Forensics"
+  },
+  "schemaVersion": 1
+}
