@@ -3,11 +3,11 @@
   "createdAt": "2026-12-14",
   "homepage": "https://holosol.xyz",
   "identifier": "holosol-superrpc",
-  "manifest": "https://holosol.xyz/mcp",
+  "manifest": "https://holosol.xyz/.well-known/ai-plugin.json",
   "meta": {
     "avatar": "https://holosol.xyz/hx402-logo.png",
     "category": "tools",
-    "description": "Zero-key multi-chain Solana and 13 EVM JSON-RPC gateway and Streamable HTTP MCP server (Official MCP Registry xyz.holosol/superrpc) with free discovery/probes, live cross-chain bridge quotes, and x402 v2 pay-per-call USDC billing.",
+    "description": "Zero-key multi-chain Solana and 13 EVM JSON-RPC gateway plugin (backed by OpenAPI 3.1 + Streamable HTTP MCP) with free discovery probes, live cross-chain bridge quotes, and x402 v2 pay-per-call USDC billing.",
     "tags": [
       "mcp",
       "rpc",
