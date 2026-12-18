@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "افزونه درگاه JSON-RPC چندزنجیره‌ای بدون کلید برای Solana و ۱۳ شبکه EVM (مبتنی بر OpenAPI 3.1 و Streamable HTTP MCP) با کاوش‌های رایگان، نقل‌قول‌های زنده پل بین‌زنجیره‌ای و صورت‌حساب USDC به‌ازای هر فراخوانی از طریق x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

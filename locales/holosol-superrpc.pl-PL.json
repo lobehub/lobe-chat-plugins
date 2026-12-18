@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Wtyczka bezkluczowej bramy JSON-RPC dla wielu łańcuchów Solana i 13 sieci EVM (oparta na OpenAPI 3.1 + Streamable HTTP MCP) z darmowymi sondami wykrywania, aktualnymi wycenami mostów międzyłańcuchowych i rozliczaniem USDC za wywołanie przez x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

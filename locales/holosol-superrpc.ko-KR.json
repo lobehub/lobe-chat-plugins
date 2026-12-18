@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "제로 키 멀티체인 Solana 및 13개 EVM JSON-RPC 게이트웨이 플러그인(OpenAPI 3.1 + Streamable HTTP MCP 기반)으로, 무료 탐색 프로브, 실시간 크로스체인 브리지 견적, x402 v2 기반 호출당 USDC 결제를 제공합니다.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Plugin de passerelle JSON-RPC multichaîne sans clé pour Solana et 13 réseaux EVM (basé sur OpenAPI 3.1 + Streamable HTTP MCP) avec sondes de découverte gratuites, devis de pont interchaîne en direct et facturation USDC par appel via x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

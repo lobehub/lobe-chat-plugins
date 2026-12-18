@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "零密鑰多鏈 Solana 與 13 條 EVM JSON-RPC 閘道外掛（由 OpenAPI 3.1 + Streamable HTTP MCP 驅動），提供免費探索測試、即時跨鏈橋接報價，以及 x402 v2 按次付費 USDC 計費。",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}
