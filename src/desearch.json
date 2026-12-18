@@ -1,0 +1,15 @@
+{
+  "author": "Desearch",
+  "createdAt": "2026-12-18",
+  "homepage": "https://desearch.ai/?utm_source=lobechat&utm_medium=referral",
+  "identifier": "desearch",
+  "manifest": "https://raw.githubusercontent.com/Desearch-ai/mcp-desearch/main/lobechat/manifest.json",
+  "meta": {
+    "avatar": "🔎",
+    "description": "Search the web, extract page content, and find companies and people with Desearch Web Search, Extract, Company Search and People Search.",
+    "tags": ["web", "search", "company", "people"],
+    "title": "Desearch",
+    "category": "web-search"
+  },
+  "schemaVersion": 1
+}
