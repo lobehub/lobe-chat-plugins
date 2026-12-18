@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Anahtarsız çoklu zincir Solana ve 13 EVM JSON-RPC ağ geçidi eklentisi (OpenAPI 3.1 + Streamable HTTP MCP destekli); ücretsiz keşif testleri, canlı zincirler arası köprü teklifleri ve x402 v2 ile çağrı başına USDC faturalandırma sunar.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

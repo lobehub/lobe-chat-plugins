@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "إضافة بوابة JSON-RPC متعددة السلاسل بدون مفاتيح لسولانا و13 شبكة EVM (مدعومة بـ OpenAPI 3.1 وMCP عبر Streamable HTTP) مع اختبارات استكشاف مجانية، وعروض أسعار جسور فورية عبر السلاسل، وفوترة USDC لكل استدعاء عبر x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

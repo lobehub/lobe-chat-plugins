@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Plugin cổng JSON-RPC đa chuỗi không cần khóa cho Solana và 13 mạng EVM (dựa trên OpenAPI 3.1 + Streamable HTTP MCP) với các phép thử khám phá miễn phí, báo giá cầu nối giữa các chuỗi theo thời gian thực và thanh toán USDC theo lượt gọi qua x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

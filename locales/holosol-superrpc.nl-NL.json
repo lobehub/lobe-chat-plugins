@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Sleutelloze multichain JSON-RPC-gatewayplugin voor Solana en 13 EVM-netwerken (op basis van OpenAPI 3.1 + Streamable HTTP MCP) met gratis discovery-probes, live cross-chain bridge-offertes en USDC-facturering per aanroep via x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}

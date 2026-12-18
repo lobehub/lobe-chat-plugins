@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Holosol SuperRPC",
+    "description": "Плагин безключевого мультичейн JSON-RPC шлюза для Solana и 13 сетей EVM (на основе OpenAPI 3.1 + Streamable HTTP MCP) с бесплатными пробными запросами для обнаружения, актуальными межсетевыми котировками мостов и оплатой USDC за вызов через x402 v2.",
+    "tags": ["mcp", "rpc", "solana", "evm", "x402"]
+  }
+}
