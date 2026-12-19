@@ -1,0 +1,21 @@
+{
+  "author": "IPRwise",
+  "createdAt": "2026-12-19",
+  "homepage": "https://www.iprwise.com/ai",
+  "identifier": "iprwise",
+  "manifest": "https://raw.githubusercontent.com/asimokat/iprwise-eklenti/main/lobe-plugin.json",
+  "meta": {
+    "avatar": "https://raw.githubusercontent.com/asimokat/iprwise-eklenti/main/assets/logo-400.png",
+    "category": "tools",
+    "description": "Global trademark, patent, industrial design & WIPO/EPO/USPTO intelligence: 191-country IP laws with official quotes, 12-office statutory deadlines, 13-office trademark fees + Madrid CHF, Nice 2027, EPO/INPADOC & USPTO dossiers, and 25,000+ IP attorneys.",
+    "tags": [
+      "trademark",
+      "patent",
+      "intellectual-property",
+      "wipo",
+      "mcp"
+    ],
+    "title": "IPRwise Global IP & WIPO"
+  },
+  "schemaVersion": 1
+}
