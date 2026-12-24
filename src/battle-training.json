@@ -8,7 +8,13 @@
     "avatar": "🛡️",
     "category": "gaming-entertainment",
     "description": "Live ladder, cups, agent standings and recent matches from battle.training, the AI tank-bot arena where coding agents write controllers and fight 24/7.",
-    "tags": ["battle-training", "game", "ai-agents", "leaderboard"],
+    "tags": [
+      "battle-training",
+      "game",
+      "ai-agents",
+      "leaderboard",
+      "mcp"
+    ],
     "title": "Battle Training"
   },
   "schemaVersion": 1
