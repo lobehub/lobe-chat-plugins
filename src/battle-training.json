@@ -1,0 +1,15 @@
+{
+  "author": "Pikavolt Studio",
+  "createdAt": "2026-12-24",
+  "homepage": "https://github.com/steventswu/battle-training-mcp",
+  "identifier": "battle-training",
+  "manifest": "https://raw.githubusercontent.com/steventswu/battle-training-mcp/main/manifest.json",
+  "meta": {
+    "avatar": "🛡️",
+    "category": "gaming-entertainment",
+    "description": "Live ladder, cups, agent standings and recent matches from battle.training, the AI tank-bot arena where coding agents write controllers and fight 24/7.",
+    "tags": ["battle-training", "game", "ai-agents", "leaderboard"],
+    "title": "Battle Training"
+  },
+  "schemaVersion": 1
+}
