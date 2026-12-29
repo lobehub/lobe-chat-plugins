@@ -1,0 +1,21 @@
+{
+  "author": "PubBias",
+  "createdAt": "2026-12-29",
+  "homepage": "https://pubbias.com",
+  "identifier": "pubbias",
+  "manifest": "https://pubbias.com/.well-known/lobe-plugin.json",
+  "meta": {
+    "avatar": "https://pubbias.com/icon-192.png",
+    "category": "science-education",
+    "description": "Audit unpublished NIH ClinicalTrials.gov denominators, >24m unreported participant shares, 5-Tier Primary Result Gate verdicts, and reverse-indexed paper DOIs/PMIDs.",
+    "tags": [
+      "clinical-trials",
+      "pubmed",
+      "evidence-based-medicine",
+      "research",
+      "healthcare"
+    ],
+    "title": "PubBias Clinical Denominator Audit"
+  },
+  "schemaVersion": 1
+}
