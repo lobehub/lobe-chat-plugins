@@ -1,0 +1,19 @@
+{
+  "author": "LetsFG",
+  "homepage": "https://letsfg.co",
+  "identifier": "letsfg",
+  "manifest": "https://letsfg.co/developers/api/.well-known/ai-plugin.json",
+  "meta": {
+    "avatar": "https://letsfg.co/logo.png",
+    "tags": [
+      "travel",
+      "flights",
+      "hotels",
+      "booking"
+    ],
+    "title": "LetsFG",
+    "description": "Search and book flights and hotels: live fares from more than 200 airlines and bookable hotel rates with the total price.",
+    "category": "lifestyle"
+  },
+  "schemaVersion": 1
+}
