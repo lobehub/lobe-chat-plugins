@@ -1,0 +1,20 @@
+{
+  "author": "apenugon",
+  "homepage": "https://github.com/apenugon/chronovm",
+  "identifier": "chronovm",
+  "manifest": "https://chronovm.com/assets/lobe-plugin.json",
+  "meta": {
+    "avatar": "⚡",
+    "category": "tools",
+    "description": "Execute code and run parallel AI agent swarms inside hardware-isolated bare-metal AMD Zen 5 Linux 6.12 KVM microVMs (~12 ms TTI, live Merkle CoW forks, $0/hr idle sleep).",
+    "tags": [
+      "sandbox",
+      "code-execution",
+      "microvm",
+      "kvm",
+      "agents"
+    ],
+    "title": "ChronoVM MicroVM Sandbox"
+  },
+  "schemaVersion": 1
+}
